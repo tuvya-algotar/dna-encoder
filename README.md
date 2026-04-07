@@ -110,13 +110,6 @@ No backend or frameworks are used to keep the model lightweight, accessible, and
 
 ---
 
-## 🚀 Live Demo
-
-🔗 **Live Website:**
-[(https://tuvya7.github.io/dna-word-encoder/)]
-
----
-
 ## 📚 Academic Context
 
 * Course: **Elements of Biology**
